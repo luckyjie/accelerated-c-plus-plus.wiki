@@ -6,6 +6,7 @@ Welcome to the accelerated-c-plus-plus wiki!
 
 **实现的功能**：
 1. 输入几行字符，给这些字符加上星号框；
+
 2. 实现原始字符串和加框后的文本进行垂直和水平方向上的联结
 
 效果图：
