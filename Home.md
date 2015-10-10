@@ -9,5 +9,5 @@ Welcome to the accelerated-c-plus-plus wiki!
 2. 实现原始字符串和加框后的文本进行垂直和水平方向上的联结
 
 效果图：
-![编译图](https://github.com/luckyjie/accelerated-c-plus-plus/issues/1)
+![编译图](https://cloud.githubusercontent.com/assets/11827463/10409586/028dd284-6f59-11e5-89aa-8be21fd18bd3.jpg)
  
