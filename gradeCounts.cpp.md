@@ -13,3 +13,4 @@
 
 程序结果所下所示：
 
+![](https://cloud.githubusercontent.com/assets/11827463/10411027/6227dc54-6f8a-11e5-8d2d-9b9fca489864.png)
